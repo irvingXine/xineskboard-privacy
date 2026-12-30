@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · XinesKboard</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      background: #f4f6fb;
+      color: #1e293b;
+    }
+    main { max-width: 820px; margin: 0 auto; padding: 32px 20px 56px; }
+    header { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; justify-content: space-between; margin-bottom: 8px; }
+    h1 { font-size: 1.9rem; margin: 0; }
+    h2 { font-size: 1.2rem; margin: 28px 0 8px; }
+    p, li { font-size: 1rem; }
+    ul { padding-left: 1.3em; }
+    li { margin: 6px 0; }
+    a { color: #2563eb; }
+    .meta { color: #64748b; font-size: .95rem; margin: 0 0 20px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px 26px; box-shadow: 0 1px 2px rgba(15, 23, 42, .05); }
+    .summary { background: #eef4ff; border-color: #cfe0ff; }
+    footer { margin-top: 28px; color: #64748b; font-size: .9rem; }
+    code { background: #eef2f7; padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0b1220; color: #e2e8f0; }
+      .card { background: #111827; border-color: #334155; }
+      .summary { background: #17233d; border-color: #2c4370; }
+      .meta, footer { color: #94a3b8; }
+      a { color: #60a5fa; }
+      code { background: #1f2937; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Política de privacidad de XinesKboard</h1>
+    <a href="en.html" lang="en">English</a>
+  </header>
+  <p class="meta">Última actualización: 29 de diciembre de 2026 · Responsable: Irving M («XinesKboard») · Contacto: <a href="mailto:irvingxine@gmail.com">irvingxine@gmail.com</a></p>
+
+  <div class="card">
+    <p>XinesKboard es un teclado para Android (método de entrada) que funciona en el dispositivo. No requiere crear una cuenta, no muestra anuncios y no vende ni comparte datos personales. Esta política explica qué se guarda en tu teléfono, qué permisos se usan y cuándo existe conexión a internet.</p>
+  </div>
+
+  <h2>Resumen</h2>
+  <div class="card summary">
+    <ul>
+      <li>No recopilamos ni transmitimos datos personales a Irving M ni a terceros con fines publicitarios o analíticos.</li>
+      <li>Sin cuentas, sin anuncios, sin analítica y sin rastreadores.</li>
+      <li>Los ajustes, el aprendizaje, el portapapeles y los modelos descargados se quedan en tu dispositivo.</li>
+      <li>Solo hay conexión a internet cuando tú pides descargar un modelo de texto o de voz.</li>
+      <li>El micrófono solo se usa mientras mantienes pulsada la tecla Enter para dictar; el audio se procesa en el dispositivo y no se guarda ni se envía.</li>
+    </ul>
+  </div>
+
+  <h2>Datos guardados en tu dispositivo</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Ajustes:</strong> idioma, tema, altura del teclado, opciones de corrección y aprendizaje, etc.</li>
+      <li><strong>Aprendizaje:</strong> palabras, correcciones, pares de contexto, palabras personalizadas y actividad diaria. Se guarda cifrado con AES-GCM y una clave de Android Keystore. Puedes borrarlo en Ajustes → Datos aprendidos → Borrar datos aprendidos.</li>
+      <li><strong>Copias del aprendizaje:</strong> hasta tres archivos JSON en el almacenamiento privado de la app, sin contraseña. No salen del dispositivo salvo que tú uses «Compartir» o «Importar» en Ajustes.</li>
+      <li><strong>Historial del portapapeles:</strong> hasta 20 textos recientes en el almacenamiento privado de la app. Se puede borrar desde la pantalla Portapapeles de la app. Los textos pegados en campos de contraseña y los campos de KeePassDX no se guardan en el historial ni en el aprendizaje.</li>
+      <li><strong>Modelos opcionales de texto y voz:</strong> se descargan solo si los pides y se guardan en el almacenamiento privado de la app.</li>
+      <li>La copia de seguridad en la nube de Android está desactivada (<code>allowBackup=false</code>).</li>
+      <li>Si desinstalas la app se eliminan estos datos locales y los modelos descargados.</li>
+    </ul>
+  </div>
+
+  <h2>Permisos y funciones</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Micrófono (<code>RECORD_AUDIO</code>):</strong> dictado por voz. Se activa al mantener pulsada la tecla Enter y el audio se convierte a texto en el dispositivo mediante Vosk, Whisper o Parakeet. El audio no se almacena ni se transmite. Si no concedes el permiso, el teclado sigue funcionando sin dictado.</li>
+      <li><strong>Internet (<code>INTERNET</code>):</strong> solo para descargar modelos opcionales que tú eliges (Qwen2.5, Whisper, Parakeet, Vosk) por HTTPS desde <code>huggingface.co</code> y <code>alphacephei.com</code>. Como en cualquier descarga web, esos servidores reciben la petición (dirección IP y agente de usuario). El texto que escribes, el audio, el aprendizaje y el portapapeles no se envían.</li>
+      <li><strong>Vibración (<code>VIBRATE</code>):</strong> respuesta táctil al pulsar teclas.</li>
+      <li><strong>Notificaciones (<code>POST_NOTIFICATIONS</code>):</strong> mostrar el progreso de las descargas; es opcional.</li>
+      <li><strong>Servicio en primer plano de sincronización de datos:</strong> solo durante las descargas de modelos iniciadas por ti; termina al completarse o cancelarse.</li>
+    </ul>
+  </div>
+
+  <h2>Datos que no se recopilan</h2>
+  <div class="card">
+    <p>No recopilamos tu nombre, correo, contactos, ubicación, identificadores del dispositivo, identificador de publicidad ni historial de navegación. No usamos SDK de anuncios ni de analítica y no creamos perfiles sobre ti.</p>
+  </div>
+
+  <h2>Compartir copias del aprendizaje</h2>
+  <div class="card">
+    <p>Si usas «Compartir» o «Exportar» en Ajustes → Datos aprendidos, la app genera un archivo JSON sin contraseña y lo entrega a la aplicación que tú elijas. Es una acción manual: el uso posterior de ese archivo depende de ti y del destinatario.</p>
+  </div>
+
+  <h2>Menores</h2>
+  <div class="card">
+    <p>La app no está dirigida a menores de 13 años y no recopila deliberadamente datos de menores.</p>
+  </div>
+
+  <h2>Seguridad</h2>
+  <div class="card">
+    <p>Los datos viven en el almacenamiento privado de la app. El aprendizaje se cifra con una clave de Android Keystore, las descargas usan HTTPS y la app no permite tráfico en claro.</p>
+  </div>
+
+  <h2>Terceros y licencias</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Hugging Face</strong> (<code>huggingface.co</code>) y <strong>Alpha Cephei</strong> (<code>alphacephei.com</code>) alojan las descargas de modelos opcionales; a esas peticiones se aplican sus propias políticas.</li>
+      <li>Los diccionarios, la tipografía, las librerías y los modelos de terceros tienen sus licencias y créditos documentados en el archivo <code>CREDITS.md</code> del proyecto.</li>
+      <li>Esta página está alojada en GitHub Pages; GitHub puede registrar datos técnicos básicos de acceso (por ejemplo, la dirección IP) según su propia política de privacidad.</li>
+    </ul>
+  </div>
+
+  <h2>Cambios</h2>
+  <div class="card">
+    <p>Podemos actualizar esta política. Publicaremos la nueva versión en esta misma página con la fecha actualizada y, si el cambio es importante, lo indicaremos en la app o en la ficha de Google Play.</p>
+  </div>
+
+  <h2>Contacto</h2>
+  <div class="card">
+    <p>Para cualquier duda o solicitud relacionada con la privacidad: <a href="mailto:irvingxine@gmail.com">irvingxine@gmail.com</a>.</p>
+  </div>
+
+  <footer>XinesKboard · Política de privacidad · <a href="en.html" lang="en">Read in English</a></footer>
+</main>
+</body>
+</html>
